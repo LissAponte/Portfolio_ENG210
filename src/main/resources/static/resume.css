@@ -1,53 +1,35 @@
 /* =====================================================================
    Resume page styles (shared styles live in styles.css)
+   To update the resume, replace resume.png and resume.pdf in this folder.
    ===================================================================== */
 
-/* ========== Timeline entries ========= */
+/* ========== Download buttons ========= */
 
-.timeline {
-    list-style: none;
-    border-left: 3px solid var(--periwinkle);
-    padding-left: 1.25rem;
-}
-
-.timeline li {
-    position: relative;
-    padding-bottom: 1.1rem;
-}
-
-.timeline li:last-child {
-    padding-bottom: 0;
-}
-
-.timeline li::before {
-    content: "";
-    position: absolute;
-    left: calc(-1.25rem - 8px);
-    top: 0.45rem;
-    width: 13px;
-    height: 13px;
-    border-radius: 50%;
-    background-color: var(--surface);
-    border: 3px solid var(--accent);
-}
-
-.timeline h3 {
+.resume-actions {
     display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 0.5rem;
+    justify-content: center;
+    gap: 0.8rem;
     flex-wrap: wrap;
 }
 
-.date {
-    font-size: 0.85rem;
-    font-weight: 600;
-    color: var(--black);
-    background-color: var(--accent-soft);
-    padding: 0.1rem 0.6rem;
-    border-radius: 999px;
+/* ========== Resume image ========= */
+
+.resume-sheet {
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-.timeline p {
-    font-size: 0.95rem;
+.resume-sheet a {
+    display: block;
+    cursor: zoom-in;
+}
+
+.resume-sheet img {
+    width: 100%;
+    height: auto;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-md);
 }
