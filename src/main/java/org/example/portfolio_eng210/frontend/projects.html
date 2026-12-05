@@ -1,84 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width-device-width, initial-scale=1.0">
-    <meta name="description" content="Projects, Ongoing, finished, unfinished">
-    <meta name="keywords" content="Webs, apps, developed, projects">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Software development projects by Liss Aponte Rivera, ongoing and finished.">
+    <meta name="keywords" content="Web, apps, developed, projects">
     <meta name="author" content="Liss Aponte">
 
+    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="projects.css">
 
-    <Title>Software Development Projects!</Title>
+    <title>Projects | Liss Aponte Rivera</title>
 </head>
-
 <body>
-<audio controls autoplay loop>
-    <source src="mondamusic-background-music-487307.mp3" type="audio/mpeg">
-    <!--   Audio from https://pixabay.com/music/search/background%20music/ -->
-    Your browser does not support the audio element.
-</audio>
-<div class="wrapper">
-    <h2>In this section I show some of my projects(ongoing or finished) </h2>
-</div>
 
-
-<header role="banner">
-    <div class="container">
-        <h1>Software projects: </h1>
-        <p class="tagline"> SE projects</p>
+<header class="site-header" role="banner">
+    <div class="nav-container">
+        <a class="brand" href="index.html">Liss Aponte <span>Rivera</span></a>
+        <nav role="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html" aria-current="page">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
     </div>
-
 </header>
 
-<nav role="navigation" aria-label="Main navigation">
-
-    <div class="nav-container">
-        <ul>
-            <li><a href="index.html" aria-describedby="index-desc">Back to Homepage</a></li>
-            <li><a href="contact.html" aria-describedby="contact-desc">Contact Information</a></li>
-            <li><a href="skills.html" aria-describedby="skills-desc">Skills</a></li>
-            <li><a href="resume.html" aria-describedby="resume-desc">Resume</a></li>
-        </ul>
-    </div>
-
-</nav>
+<section class="page-hero">
+    <h1>Software Projects</h1>
+    <p class="tagline">A selection of my software engineering work, both ongoing and finished.</p>
+</section>
 
 <main>
-
-    <section>
-        <div class="project-container">
-<!--            add tables/detail logic for the github repository links a -->
-<!--           Also add a short description and progress status of each project -->
-                      <table>
-                          <th> <a href="https://github.com/LissAponte/NumberGuessingGame">Number Guessing Game with C#</a>
-                              <p1>The number guessing game is one of the coding examples I've used for both Java and C#.
-                                  This one here is C# which is the best one I have made so far!</p1>
-                          </th>
-                          <th>
-                              <a href="https://github.com/LissAponte/CSC210">Old Portfolio</a>
-                              <p1>This was my first website portfolio, unlike the current one, this one did not get deployed. However, I will always be
-                              proud of my "demo" for my portfolio.</p1>
-                          </th>
-                      </table>
-
-
-
-        </div>
+    <section class="grid grid-2">
+        <article class="card project">
+            <span class="badge">C#</span>
+            <h3>Number Guessing Game</h3>
+            <p>
+                The number guessing game is one of the coding exercises I have built in both Java and C#.
+                This C# version is the best one I have made so far.
+            </p>
+            <a class="btn btn-outline" href="https://github.com/LissAponte/NumberGuessingGame">View on GitHub</a>
+        </article>
     </section>
 
-    <section>
-        <div class="final-container">
-            <p1>There are many projects to come. I am excited to eventually, post my capstone which is still some time away!
-                Regardless, I hope to continue adding other projects, finished or ongoing. This portfolio will be updated every once in a while with new
-                projects to come!</p1>
-            <p1> <a href="https://github.com/LissAponte?tab=overview&from=2026-01-01&to=2026-01-31">My github repository for my projects!</a></p1>
-        </div>
+    <section class="card more">
+        <h2>More to come</h2>
+        <p>
+            There are many projects on the way, and I am excited to eventually share my capstone.
+            In the meantime, I will keep adding new projects, finished or ongoing, to this portfolio.
+        </p>
+        <a class="btn btn-primary" href="https://github.com/LissAponte">See all projects on GitHub</a>
     </section>
-    <footer>Copyright ©2026 by Liss Aponte</footer>
 </main>
 
+<footer>
+    <div class="footer-inner">
+        <p>Copyright &copy; 2026 Liss Aponte</p>
+    </div>
+</footer>
 </body>
-
 </html>

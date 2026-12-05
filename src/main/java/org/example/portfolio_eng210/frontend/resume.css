@@ -1,250 +1,53 @@
-/* ============= CSS Variables =================== */
+/* =====================================================================
+   Resume page styles (shared styles live in styles.css)
+   ===================================================================== */
 
-:root {
-    --bg-primary: #002147;
-    --bg-secondary: #c4a2fc;
-    --text-primary: #050035;
-    --text-secondary: cornflowerblue;
-    --color-primary: #0047AB;
-    --color-secondary: #d9c6f9;
-    --border-color: black;
-    --shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
-    --border-radius-sm: 30px;
-    --border-radius-md: 50px;
-    --border-radius-lg: 100px;
-}
+/* ========== Timeline entries ========= */
 
-/* =========== Reset & Base ========== */
-
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'Segoe UI', sans-serif;
-    background-image: url("https://c.tenor.com/yVWUYY3Peg0AAAAM/typing.gif");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    color: cornflowerblue;
-    line-height: 1.6;
-    padding: 2rem;
-}
-
-/* =========== Header ========== */
-
-header{
-    text-align: center;
-    background-color: #002147;
-    position: fixed;
-    top: 1rem;
-    right: 1rem;
-    color: cornflowerblue;
-    padding: 2rem;
-    border-radius: 100px;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    margin-bottom: 2rem;
-}
-
-header h1{
-    font-size: 2rem;
-    color: cornflowerblue;
-}
-
-
-
-/* =========== Navigation ========== */
-
-nav ul{
-    display: flex;
-    justify-content: center;
+.timeline {
     list-style: none;
-    margin:  1rem 0 2rem 0;
-    gap: 1.5rem;
+    border-left: 3px solid var(--periwinkle);
+    padding-left: 1.25rem;
+}
+
+.timeline li {
+    position: relative;
+    padding-bottom: 1.1rem;
+}
+
+.timeline li:last-child {
+    padding-bottom: 0;
+}
+
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: calc(-1.25rem - 8px);
+    top: 0.45rem;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: var(--surface);
+    border: 3px solid var(--accent);
+}
+
+.timeline h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.5rem;
     flex-wrap: wrap;
 }
 
-nav a{
-    text-decoration: none;
-    color: cornflowerblue;
-    font-weight: bold;
-    transition: color 0.3s ease;
-    font-size: 2.4rem;
-
+.date {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--black);
+    background-color: var(--accent-soft);
+    padding: 0.1rem 0.6rem;
+    border-radius: 999px;
 }
 
-nav a:hover{
-    color: #0047AB;
-    text-decoration: underline;
+.timeline p {
+    font-size: 0.95rem;
 }
-
-.nav-container {
-    margin-top: 4rem;
-    margin-left: 17rem;
-    max-width: 1200px;
-    padding: 0 20px;
-    background-color: #002147;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    border-radius: 30px;
-}
-
-/* =========== Main ========== */
-
-main{
-    max-width: 900px;
-    margin: auto;
-}
-
-
-.wrapper{
-    max-width: 1300px;
-    margin: auto;
-    padding: 2rem;
-    background-color: #002147;
-    border-radius: 60px;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-}
-
-/* ========== Containers ========= */
-
-.volunteering-container {
-    background-color: #002147;
-    margin-top: 2rem;
-    margin-left: -25rem;
-    margin-right: auto;
-    padding: 2rem;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    border-radius: 50px;
-    width: 800px;
-    min-width: 400px;
-    box-sizing: border-box;
-    color: cornflowerblue;
-
-}.work-container {
-    background-color: #002147;
-    margin-top: 2rem;
-    margin-left: -25rem;
-    margin-right: auto;
-    padding: 2rem;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    border-radius: 50px;
-    width: 800px;
-    min-width: 400px;
-    box-sizing: border-box;
-    color: cornflowerblue;
-}
-
-.certifications-container {
-    background-color: #002147;
-    margin-top: -25rem;
-    margin-left: 30rem;
-    margin-right: auto;
-    padding: 2rem;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    border-radius: 50px;
-    width: 800px;
-    min-width: 400px;
-    box-sizing: border-box;
-    color: cornflowerblue;
-}
-
-.education-container {
-    background-color: #002147;
-    margin-top: 2rem;
-    margin-left: 30rem;
-    margin-right: auto;
-    padding: 2rem;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    border-radius: 50px;
-    width: 800px;
-    min-width: 400px;
-    box-sizing: border-box;
-    color: cornflowerblue;
-}
-
-/* ========== Details ======== */
-
-details {
-    margin-top: 2rem;
-    padding: 1.5rem;
-    background-color: #c4a2fc;
-    border: 1px solid #050035;
-    border-radius: 100px;
-}
-
-details summary {
-    cursor: pointer;
-    font-weight: bold;
-}
-
-/* ========== Headings =========== */
-
-h2{
-    color: cornflowerblue;
-    margin-bottom: 1rem;
-    margin-left: 5rem;
-}
-
-
-/* ========= P ===========*/
-p{
-    color: cornflowerblue;
-    text-align: justify;
-    font-size: 1.5rem;
-}
-
-p1{
-    color: cornflowerblue;
-    margin-left: 5rem;
-    font-weight: bold;
-}
-
-/* ========== footer ========= */
-
-footer{
-    color: white;
-    margin-top: 15rem;
-    margin-left:-28rem;
-}
-
-/* ========== responsive design ========= */
-
-@media (max-width: 768px) {
-    nav ul {
-        flex-direction: column;
-        align-items: center;
-        gap: 1rem;
-    }
-
-    .theme-toggle {
-        position: static;
-        margin-bottom: 1rem;
-    }
-
-    @media print {
-        .theme-toggle {
-            display: none;
-        }
-
-        body {
-            background: white;
-            color: black;
-        }
-    }
-}
-

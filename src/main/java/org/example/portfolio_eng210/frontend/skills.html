@@ -1,94 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width-device-width, initial-scale=1.0">
-    <meta name="description" content="Skills, languages, social skills, knowledge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Skills of Liss Aponte Rivera: programming languages, spoken languages and professional skills.">
     <meta name="keywords" content="Skills, coding languages, experiences">
     <meta name="author" content="Liss Aponte">
 
+    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="skills.css">
 
-    <Title>Skills!</Title>
+    <title>Skills | Liss Aponte Rivera</title>
 </head>
-
 <body>
-<audio controls autoplay loop>
-    <source src="mondamusic-background-music-487307.mp3" type="audio/mpeg">
-    <!--   Audio from https://pixabay.com/music/search/background%20music/ -->
-    Your browser does not support the audio element.
-</audio>
-<div class="wrapper">
-    <h1>Inspirational quote: </h1>
-</div>
 
-
-
-
-<header role="banner">
-    <div class="container">
-        <h1>“For the things we have to learn before we can do them, we learn by doing them.”</h1>
-        <p class="tagline">Aristotle</p>
+<header class="site-header" role="banner">
+    <div class="nav-container">
+        <a class="brand" href="index.html">Liss Aponte <span>Rivera</span></a>
+        <nav role="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="skills.html" aria-current="page">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
     </div>
-
 </header>
 
-<nav role="navigation" aria-label="Main navigation">
-
-    <div class="nav-container">
-        <ul>
-            <li><a href="index.html" aria-describedby="index-desc">Back to Homepage</a></li>
-            <li><a href="contact.html" aria-describedby="contact-desc">Contact Information</a></li>
-            <li><a href="projects.html" aria-describedby="projects-desc">Projects</a></li>
-            <li><a href="resume.html" aria-describedby="resume-desc">Resume</a></li>
-        </ul>
-    </div>
-
-</nav>
+<section class="page-hero">
+    <h1>Skills</h1>
+    <blockquote class="tagline">
+        &ldquo;For the things we have to learn before we can do them, we learn by doing them.&rdquo;
+        <cite>&mdash; Aristotle</cite>
+    </blockquote>
+</section>
 
 <main>
+    <section class="card">
+        <h2>Programming languages &amp; technologies</h2>
+        <p class="muted">Languages I have learned or am currently learning.</p>
+        <ul class="tags">
+            <li>Python</li>
+            <li>JavaScript</li>
+            <li>Java</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>C++</li>
+            <li>C#</li>
+            <li>JSON</li>
+            <li>APIs <span>(learning)</span></li>
+        </ul>
+    </section>
 
-    <section>
-        <div class="skill-container">
-         <h2>Coding languages I learn or am learning: </h2>
-            <ol>
-                    <li>Python</li>
-                    <li>JavaScript</li>
-                    <li>Java</li>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>C++</li>
-                    <li>C#</li>
-                    <li>Learning about APIs</li>
-                    <li>JSON</li>
-            </ol>
-
+    <section class="grid grid-2">
+        <div class="card">
+            <h2>Spoken languages</h2>
+            <ul class="list">
+                <li>Spanish <span class="meta">Native</span></li>
+                <li>English <span class="meta">Fluent</span></li>
+                <li>Brazilian Portuguese <span class="meta">Beginner</span></li>
+            </ul>
         </div>
-        <div class="languages-container">
-            <h2>Languages I know: </h2>
-            <ol>
-                <li>Spanish -Native</li>
-                <li>English - Fluent</li>
-                <li>Brazilian Portuguese - Beginner</li>
-            </ol>
 
-        </div>
-        <div class="Other-skills-container">
-            <h2>Other skills: </h2>
-            <ol>
-                <li>Strong technical aptitude with demonstrated ability to learn and adapt to new technologies quickly.</li>
-                <li>Adept at critical thinking and resolving complex issues.</li>
-                <li>Proficient in technical writing, with ongoing efforts to further refine my skills.</li>
-                <li>Effective team communication.</li>
-                <li>Effective team communication.</li>
-                <li>Proficient in math and science.</li>
-                <li>Service-oriented abilities</li>
-            </ol>
+        <div class="card">
+            <h2>Professional skills</h2>
+            <ul class="list">
+                <li>Strong technical aptitude; quick to learn and adapt to new technologies</li>
+                <li>Critical thinking and resolving complex issues</li>
+                <li>Technical writing, with ongoing efforts to keep improving</li>
+                <li>Effective team communication</li>
+                <li>Proficient in math and science</li>
+                <li>Service-oriented</li>
+            </ul>
         </div>
     </section>
-    <footer>Copyright ©2026 by Liss Aponte</footer>
 </main>
-</body>
 
+<footer>
+    <div class="footer-inner">
+        <p>Copyright &copy; 2026 Liss Aponte</p>
+    </div>
+</footer>
+</body>
 </html>

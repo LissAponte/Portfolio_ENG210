@@ -1,77 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width-device-width, initial-scale=1.0">
-    <meta name="description" content="Contact information, email, outlook, github, linked in">
-    <meta name="keywords" content="Contact,outlook, email, linked in, github">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Liss Aponte Rivera by email, Outlook, LinkedIn or GitHub.">
+    <meta name="keywords" content="Contact, outlook, email, linkedin, github">
     <meta name="author" content="Liss Aponte">
 
+    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="contact.css">
 
-    <Title>Contact information</Title>
+    <title>Contact | Liss Aponte Rivera</title>
 </head>
-
 <body>
 
-<div class="wrapper">
-    <p> Feel free to reach out! </p>
-</div>
-
-
-<header role="banner">
-    <div class="container">
-        <h2>Ways to contact me!</h2>
+<header class="site-header" role="banner">
+    <div class="nav-container">
+        <a class="brand" href="index.html">Liss Aponte <span>Rivera</span></a>
+        <nav role="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
     </div>
-
 </header>
 
-<nav role="navigation" aria-label="Main navigation">
-
-    <div class="nav-container">
-        <ul>
-            <li><a href="index.html" aria-describedby="index-desc">Back to Homepage</a></li>
-            <li><a href="skills.html" aria-describedby="skills-desc">Skills</a></li>
-            <li><a href="projects.html" aria-describedby="projects-desc">Projects</a></li>
-            <li><a href="resume.html" aria-describedby="resume-desc">Resume</a></li>
-        </ul>
-    </div>
-
-
-</nav>
+<section class="page-hero">
+    <h1>Get in Touch</h1>
+    <p class="tagline">Feel free to reach out. I'd be happy to connect.</p>
+</section>
 
 <main>
-
-    <section>
-        <div class="contact-container">
-         <h3>You can reach me through these socials!</h3>
-            <p1>Availability depends highly on my college classes, however I am always willing to respond to messages/emails/etc and schedule a meeting time through zoom or teams!</p1>
-            <table>
-                <tr>
-
-                    <th>Gmail <img src="google-mail-gmail-icon-logo-symbol-free-png.png" alt="Gmail logo"></th>
-                    <th>Outlook <img src="OIP.png" alt="Outlook logo"></th>
-                    <th>Linked in <img src="linkedIn.png" alt="LinkedIn logo"></th>
-                    <th>Github <img src="github-6980894_1280.png" alt="Github logo"></th>
-
-
-                </tr>
-
-            </table>
-
-            <a href="mailto:jmarieaponterivera@gmail.com">My Email</a>
-            <a href="mailto:japonterivera@student.neumont.edu">My Outlook</a>
-            <a href="https://www.linkedin.com/in/joralis-aponte-0b6726328">My LinkedIn</a>
-            <a href="https://github.com/LissAponte?tab=overview&from=2026-01-01&to=2026-01-31">My GitHub</a>
-
-        </div>
-
+    <section class="card intro">
+        <p>
+            My availability depends on my college class schedule, but I always respond to messages and emails
+            and am happy to schedule a meeting over Zoom or Teams.
+        </p>
     </section>
 
-
-    <footer>Copyright ©2026 by Liss Aponte</footer>
+    <section class="contact-grid" aria-label="Contact methods">
+        <a class="card contact-card" href="mailto:jmarieaponterivera@gmail.com">
+            <img src="google-mail-gmail-icon-logo-symbol-free-png.png" alt="">
+            <h3>Gmail</h3>
+            <span class="muted">Personal email</span>
+        </a>
+        <a class="card contact-card" href="mailto:japonterivera@student.neumont.edu">
+            <img src="OIP.png" alt="">
+            <h3>Outlook</h3>
+            <span class="muted">Student email</span>
+        </a>
+        <a class="card contact-card" href="https://www.linkedin.com/in/joralis-aponte-0b6726328">
+            <img src="linkedIn.png" alt="">
+            <h3>LinkedIn</h3>
+            <span class="muted">Connect with me</span>
+        </a>
+        <a class="card contact-card" href="https://github.com/LissAponte">
+            <img src="github-6980894_1280.png" alt="">
+            <h3>GitHub</h3>
+            <span class="muted">See my code</span>
+        </a>
+    </section>
 </main>
-</body>
 
+<footer>
+    <div class="footer-inner">
+        <p>Copyright &copy; 2026 Liss Aponte</p>
+    </div>
+</footer>
+</body>
 </html>

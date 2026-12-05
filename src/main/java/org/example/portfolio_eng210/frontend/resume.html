@@ -1,90 +1,106 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width-device-width, initial-scale=1.0">
-    <meta name="description" content="Resume, Experience, Academics">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Resume of Liss Aponte Rivera: education, work experience, volunteering and certifications.">
     <meta name="keywords" content="Work, experience, volunteering, academics">
     <meta name="author" content="Liss Aponte">
 
+    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="resume.css">
 
-    <Title>Resume</Title>
+    <title>Resume | Liss Aponte Rivera</title>
 </head>
-
 <body>
-<audio controls autoplay loop>
-    <source src="mondamusic-background-music-487307.mp3" type="audio/mpeg">
-    <!--   Audio from https://pixabay.com/music/search/background%20music/ -->
-    Your browser does not support the audio element.
-</audio>
-<div class="wrapper">
-    <h1>Full organized resume!</h1>
-</div>
 
-
-<header role="banner">
-    <div class="container">
-        <h1>Resume </h1>
-        <p class="tagline"> Resume</p>
+<header class="site-header" role="banner">
+    <div class="nav-container">
+        <a class="brand" href="index.html">Liss Aponte <span>Rivera</span></a>
+        <nav role="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html" aria-current="page">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
     </div>
-
 </header>
 
-<nav role="navigation" aria-label="Main navigation">
-
-    <div class="nav-container">
-        <ul>
-            <li><a href="index.html" aria-describedby="index-desc">Back to Homepage</a></li>
-            <li><a href="contact.html" aria-describedby="contact-desc">Contact Information</a></li>
-            <li><a href="skills.html" aria-describedby="skills-desc">Skills</a></li>
-            <li><a href="projects.html" aria-describedby="projects-desc">Projects</a></li>
-        </ul>
-    </div>
-
-</nav>
+<section class="page-hero">
+    <h1>Resume</h1>
+    <p class="tagline">Education, experience, volunteer work and certifications.</p>
+</section>
 
 <main>
-
-    <section>
-        <div class="volunteering-container">
-            <h2>Volunteer work</h2>
-            <table>
-                <th>PR Animal 2021-2023: Organizing and recollecting data of rescued animals</th>
-                <th>Inés María Mendoza 2022: Cleaning and organizing data of students</th>
-                <th>Equine Therapy farm 2024: Sealing wood</th>
-                <th>Neumont College: Assisted organizing for WIT(Woman In Tech) winter Ball</th>
-                <th>President of a club in Neumont University</th>
-            </table>
-        </div>
-        <div class="work-container">
-            <h2>Word experience</h2>
-            <table>
-                <th>Currently employed(while also being a full time student) at front desk as a student worker</th>
-            </table>
-        </div>
-        <div class="certifications-container">
-            <h2>Certifications</h2>
-            <table>
-                <th>SOW Coding for women JavaScript and Python</th>
-                <th>Transient luminous events Hackathon</th>
-                <th>Personal development certificate</th>
-                <th>Portuguese course</th>
-                <th>Zoology Summer Camp</th>
-            </table>
-        </div>
-        <div class="education-container">
+    <section class="grid grid-2">
+        <div class="card">
             <h2>Education</h2>
-            <table>
-                <th>Currently in second year of College in Neumont University</th>
-                <th>Expected graduation in 2027</th>
-            </table>
+            <ul class="timeline">
+                <li>
+                    <h3>Neumont University</h3>
+                    <p class="muted">Bachelor's program, currently in second year &middot; Expected graduation 2027</p>
+                </li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Work experience</h2>
+            <ul class="timeline">
+                <li>
+                    <h3>Front Desk Student Worker</h3>
+                    <p class="muted">Current &middot; Working while studying full time</p>
+                </li>
+            </ul>
         </div>
     </section>
 
-    <footer>Copyright ©2026 by Liss Aponte</footer>
-</main>
-</body>
+    <section class="grid grid-2">
+        <div class="card">
+            <h2>Volunteer work</h2>
+            <ul class="timeline">
+                <li>
+                    <h3>PR Animal <span class="date">2021&ndash;2023</span></h3>
+                    <p class="muted">Organized and collected data on rescued animals</p>
+                </li>
+                <li>
+                    <h3>Inés María Mendoza <span class="date">2022</span></h3>
+                    <p class="muted">Cleaned and organized student data</p>
+                </li>
+                <li>
+                    <h3>Equine Therapy Farm <span class="date">2024</span></h3>
+                    <p class="muted">Sealed wood and helped maintain the facilities</p>
+                </li>
+                <li>
+                    <h3>Neumont University</h3>
+                    <p class="muted">Helped organize the Women in Tech (WIT) Winter Ball</p>
+                </li>
+                <li>
+                    <h3>Club President</h3>
+                    <p class="muted">Leads a student club at Neumont University</p>
+                </li>
+            </ul>
+        </div>
 
+        <div class="card">
+            <h2>Certifications</h2>
+            <ul class="list">
+                <li>SOW Coding for Women &mdash; JavaScript and Python</li>
+                <li>Transient Luminous Events Hackathon</li>
+                <li>Personal Development Certificate</li>
+                <li>Portuguese Course</li>
+                <li>Zoology Summer Camp</li>
+            </ul>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="footer-inner">
+        <p>Copyright &copy; 2026 Liss Aponte</p>
+    </div>
+</footer>
+</body>
 </html>

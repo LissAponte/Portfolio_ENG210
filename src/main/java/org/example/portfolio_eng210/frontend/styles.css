@@ -1,0 +1,361 @@
+/* =====================================================================
+   Shared styles for every page of the portfolio.
+   Each page also links its own page stylesheet for page-specific rules.
+   ===================================================================== */
+
+/* ============= CSS Variables =================== */
+
+:root {
+    /* Palette */
+    --black: #000807;
+    --lavender-grey: #a2a3bb;
+    --soft-periwinkle: #9395d3;
+    --periwinkle: #b3b7ee;
+    --ghost-white: #fbf9ff;
+
+    /* Roles */
+    --dark: var(--black);
+    --bg: var(--ghost-white);
+    --surface: #ffffff;
+    --text: var(--black);
+    --text-muted: rgba(0, 8, 7, 0.68);
+    --text-on-dark: var(--ghost-white);
+    --text-on-dark-muted: var(--periwinkle);
+    --accent: var(--soft-periwinkle);
+    --accent-light: var(--periwinkle);
+    --accent-soft: rgba(179, 183, 238, 0.35);
+    --border: rgba(162, 163, 187, 0.4);
+    --shadow-sm: 0 1px 3px rgba(0, 8, 7, 0.08);
+    --shadow-md: 0 8px 24px rgba(0, 8, 7, 0.12);
+    --hero-gradient: linear-gradient(135deg, var(--black) 35%, #2b2d52 75%, var(--soft-periwinkle) 140%);
+    --radius: 12px;
+    --radius-sm: 8px;
+    --max-width: 1100px;
+}
+
+/* =========== Reset & Base ========== */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, 'Helvetica Neue', Arial, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    line-height: 1.65;
+    font-size: 1rem;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    color: var(--text);
+    text-decoration-color: var(--soft-periwinkle);
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: var(--text);
+    text-decoration-color: var(--text);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--soft-periwinkle);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+/* =========== Header & Navigation ========== */
+
+.site-header {
+    background-color: var(--dark);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: var(--shadow-md);
+}
+
+.site-header .nav-container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0.9rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.brand {
+    color: var(--text-on-dark);
+    font-weight: 700;
+    font-size: 1.15rem;
+    letter-spacing: 0.3px;
+    text-decoration: none;
+}
+
+.brand:hover {
+    color: var(--periwinkle);
+}
+
+.brand span {
+    color: var(--periwinkle);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 0.25rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    display: block;
+    color: var(--lavender-grey);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.45rem 0.85rem;
+    border-radius: var(--radius-sm);
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover {
+    background-color: rgba(179, 183, 238, 0.12);
+    color: var(--ghost-white);
+}
+
+nav a[aria-current="page"] {
+    background-color: var(--periwinkle);
+    color: var(--black);
+    font-weight: 600;
+}
+
+/* =========== Page Hero ========== */
+
+.page-hero {
+    background: var(--hero-gradient);
+    color: var(--text-on-dark);
+    padding: 3.5rem 1.5rem;
+    text-align: center;
+}
+
+.page-hero h1 {
+    font-size: clamp(1.9rem, 4vw, 2.6rem);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.page-hero .tagline {
+    margin-top: 0.5rem;
+    font-size: 1.1rem;
+    color: var(--text-on-dark-muted);
+    max-width: 640px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* =========== Main ========== */
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+section + section {
+    margin-top: 2rem;
+}
+
+.card {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-sm);
+    padding: 2rem;
+}
+
+.grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.grid-2 {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+/* ========== Headings & Text =========== */
+
+h2 {
+    color: var(--text);
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 3px solid var(--periwinkle);
+}
+
+h3 {
+    color: var(--text);
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+p {
+    color: var(--text);
+}
+
+p + p {
+    margin-top: 1rem;
+}
+
+.muted {
+    color: var(--text-muted);
+}
+
+/* ========== Lists =========== */
+
+.list {
+    list-style: none;
+}
+
+.list li {
+    position: relative;
+    padding: 0.55rem 0 0.55rem 1.4rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.list li:last-child {
+    border-bottom: none;
+}
+
+.list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 1.15rem;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--soft-periwinkle);
+}
+
+.list .meta {
+    display: block;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+/* ========== Buttons =========== */
+
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.4rem;
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn-primary {
+    background-color: var(--soft-periwinkle);
+    color: var(--black);
+}
+
+.btn-primary:hover {
+    background-color: var(--black);
+    color: var(--ghost-white);
+}
+
+.btn-outline {
+    border: 2px solid var(--soft-periwinkle);
+    color: var(--black);
+}
+
+.btn-outline:hover {
+    background-color: var(--soft-periwinkle);
+    color: var(--black);
+}
+
+/* ========== Footer ========= */
+
+footer {
+    background-color: var(--dark);
+    color: var(--lavender-grey);
+    font-size: 0.9rem;
+}
+
+footer p {
+    color: var(--lavender-grey);
+}
+
+.footer-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 1.25rem 1.5rem;
+    text-align: center;
+}
+
+/* ========== Responsive design ========= */
+
+@media (max-width: 700px) {
+    .site-header {
+        position: static;
+    }
+
+    .site-header .nav-container {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    main {
+        padding: 2rem 1rem;
+    }
+
+    .card {
+        padding: 1.5rem;
+    }
+}
+
+@media print {
+    .site-header {
+        display: none;
+    }
+
+    body,
+    .card {
+        background: #ffffff;
+        color: #000000;
+        box-shadow: none;
+    }
+
+    .page-hero {
+        background: none;
+        color: #000000;
+    }
+}

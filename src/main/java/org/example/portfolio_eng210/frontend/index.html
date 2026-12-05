@@ -1,71 +1,90 @@
 <!DOCTYPE html>
-
-
- <html lang="en">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width-device-width, initial-scale=1.0">
-    <meta name="description" content="Personal website - About me, Interests, Favorite Sites, Future Plans">
-    <meta name="keywords" content="Bio, About me, Interests, Favorite sites, Future plans">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Liss Aponte Rivera, software development student at Neumont University.">
+    <meta name="keywords" content="Liss Aponte Rivera, portfolio, software development, Neumont University">
     <meta name="author" content="Liss Aponte">
 
+    <link rel="stylesheet" href="styles.css">
     <link rel="stylesheet" href="index.css">
 
-    <Title>Portfolio</Title>
+    <title>Liss Aponte Rivera | Portfolio</title>
 </head>
 <body>
-<audio controls autoplay loop>
-    <source src="mondamusic-background-music-487307.mp3" type="audio/mpeg">
-<!--   Audio from https://pixabay.com/music/search/background%20music/ -->
-    Your browser does not support the audio element.
-</audio>
-<div class="wrapper">
-    <h2>Welcome to my portfolio!</h2>
-    <p1> Here are some things about me!</p1>
 
-</div>
-
-
-<header role="banner">
-    <div class="container">
-        <h1> Liss Aponte Rivera</h1>
-        <p class="tagline"> Portfolio!</p>
+<header class="site-header" role="banner">
+    <div class="nav-container">
+        <a class="brand" href="index.html">Liss Aponte <span>Rivera</span></a>
+        <nav role="navigation" aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
     </div>
-
 </header>
 
-<nav role="navigation" aria-label="Main navigation">
-
-    <div class="nav-container">
-        <ul>
-            <li><a href="contact.html" aria-describedby="Contact-desc">Contact Information</a></li>
-            <li><a href="skills.html" aria-describedby="skills-desc">Skills</a></li>
-            <li><a href="projects.html" aria-describedby="projects-desc">Projects</a></li>
-            <li><a href="resume.html" aria-describedby="resume-desc">Resume</a></li>
-        </ul>
+<section class="hero">
+    <div class="hero-inner">
+        <div class="hero-text">
+            <p class="eyebrow">Welcome to my portfolio</p>
+            <h1>Liss Aponte Rivera</h1>
+            <p class="hero-role">Software Development Student &middot; Neumont University</p>
+            <p class="hero-summary">
+                I enjoy turning ideas into user-friendly web applications, with a focus on
+                creativity and great customer experiences.
+            </p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="projects.html">View my projects</a>
+                <a class="btn btn-outline-light" href="contact.html">Get in touch</a>
+            </div>
+        </div>
+        <div class="hero-photo">
+            <img src="MyPhoto.jpg" alt="Portrait of Liss Aponte Rivera">
+        </div>
     </div>
+</section>
 
-</nav>
 <main>
-
-    <section>
-        <div class="About-container">
-            <h3>A little about me!</h3>
-            <p>I was born on and raised in Puerto Rico. Right after highschool I went immediately to university.
-            This is where Neumont University comes into play. From dreaming big to actually taking that first big step,
-            college classes have been helping me mold into the professional I want to be. The biggest aspiration I have is
-                to implement my creativity in web based apps for the public use(Client/Costumer service, etc). In this portfolio, I hope to continue
-            to update my projects and skills as I learn and master them.</p>
-        </div>
-        <div class="img-container">
-            <img src="MyPhoto.jpg" alt="Picture of Liss Aponte Rivera">
-        </div>
+    <section class="card about">
+        <h2>About me</h2>
+        <p>
+            I was born and raised in Puerto Rico, and went straight to university after high school.
+            That is where Neumont University comes in: from dreaming big to taking that first big step,
+            my college classes have been shaping me into the professional I want to be.
+        </p>
+        <p>
+            My biggest aspiration is to apply my creativity to web-based applications for public use,
+            such as client and customer service tools. I will keep updating this portfolio with new
+            projects and skills as I learn and master them.
+        </p>
     </section>
 
-
+    <section class="grid grid-3 highlights" aria-label="Highlights">
+        <div class="card highlight">
+            <h3>Education</h3>
+            <p class="muted">Neumont University &mdash; expected graduation 2027</p>
+        </div>
+        <div class="card highlight">
+            <h3>Languages</h3>
+            <p class="muted">Spanish (native), English (fluent), Portuguese (beginner)</p>
+        </div>
+        <div class="card highlight">
+            <h3>Tech</h3>
+            <p class="muted">Java, C#, Python, JavaScript, HTML &amp; CSS</p>
+        </div>
+    </section>
 </main>
 
-<footer>Copyright ©2026 by Liss Aponte</footer>
+<footer>
+    <div class="footer-inner">
+        <p>Copyright &copy; 2026 Liss Aponte</p>
+    </div>
+</footer>
 </body>
- </html>
-
+</html>

@@ -1,207 +1,58 @@
-/* ============= CSS Variables =================== */
+/* =====================================================================
+   Projects page styles (shared styles live in styles.css)
+   ===================================================================== */
 
-:root {
-    --bg-primary: #002147;
-    --bg-secondary: #c4a2fc;
-    --text-primary: #050035;
-    --text-secondary: cornflowerblue;
-    --color-primary: #0047AB;
-    --color-secondary: #d9c6f9;
-    --border-color: black;
-    --shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
-    --border-radius-sm: 30px;
-    --border-radius-md: 50px;
-    --border-radius-lg: 100px;
-}
+/* ========== Project cards ========= */
 
-/* =========== Reset & Base ========== */
-
-
-* {
-
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'Segoe UI', sans-serif;
-    background-image: url("https://th.bing.com/th/id/R.8b35fef55fba1a201c9c7a11d3ec3d64?rik=yzc%2fGil95nArtA&pid=ImgRaw&r=0") ;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    color: #002147;
-    line-height: 1.6;
-    padding: 2rem;
-}
-
-/* =========== Header ========== */
-
-header{
-    text-align: center;
-    background-color: #002147;
-    position: fixed;
-    top: 1rem;
-    right: 1rem;
-    color: cornflowerblue;
-    padding: 2rem;
-    border-radius: 100px;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    margin-bottom: 2rem;
-}
-
-header h1{
-    font-size: 2rem;
-}
-
-
-.tagline{
-    font-style: italic;
-    font-weight:bold;
-    font-size: 1.2rem;
-    margin-top: 0.5rem;
-}
-
-/* =========== Navigation ========== */
-
-nav ul{
+.project {
     display: flex;
-    justify-content: center;
-    list-style: none;
-    margin:  1rem 0 2rem 0;
-    gap: 1.5rem;
-    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 0.8rem;
+    border-top: 4px solid var(--soft-periwinkle);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-nav a{
-    text-decoration: none;
-    color: cornflowerblue;
-    font-weight: bold;
-    transition: color 0.3s ease;
-    font-size: 2.4rem;
-
+.project:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
 }
 
-nav a:hover{
-    color: #0047AB;
-    text-decoration: underline;
+.project h3 {
+    font-size: 1.3rem;
 }
 
-.nav-container {
-    margin-top: 4rem;
-    margin-left: 14rem;
-    max-width: 1200px;
-    padding: 0 20px;
-    background-color: #002147;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    border-radius: 30px;
+.project p {
+    flex: 1;
+    color: var(--text-muted);
 }
 
-
-/* =========== Main ========== */
-
-main{
-    max-width: 900px;
-    margin: auto;
+.project .btn {
+    align-self: flex-start;
 }
 
-
-.container{
-    max-width: 900px;
-    margin: auto;
-    padding: 4rem;
+.badge {
+    align-self: flex-start;
+    background-color: var(--accent-soft);
+    color: var(--black);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.2rem 0.7rem;
+    border-radius: 999px;
 }
 
-.wrapper{
-    max-width: 1300px;
-    width: 1200px;
-    margin: auto;
-    padding: 2rem;
-    background-color: #002147;
-    border-radius: 60px;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
+/* ========== More to come ========= */
 
+.more {
+    text-align: center;
 }
 
-/* ========== Container ========= */
-
-.project-container{
-    margin-top: 4rem;
-    margin-left: -30rem;
-    max-width: 900px;
-    padding: 2rem;
-    background-color: #002147;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    border-radius: 30px;
+.more h2 {
+    border-bottom: none;
+    padding-bottom: 0;
 }
 
-.final-container{
-    margin-top: -13rem;
-    margin-left: 30rem;
-    max-width: 1200px;
-    width: 900px;
-    padding: 2rem;
-    background-color: #002147;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    border-radius: 30px;
-}
-
-a,p1{
-    color: cornflowerblue;
-    font-size: 1.2rem;
-    font-weight: bold;
-}
-
-/* ========== Headings =========== */
-
-h2{
-    color: cornflowerblue;
-    margin-bottom: 1rem;
-    margin-left: 2rem;
-    font-size: 3rem;
-}
-
-
-/* ========== footer ========= */
-
-footer{
-    color: white;
-    margin-top: 20rem;
-    margin-left: -30rem;
-}
-/* ========== responsive design ========= */
-
-
-@media (max-width: 768px) {
-    nav ul {
-        flex-direction: column;
-        align-items: center;
-        gap: 1rem;
-    }
-
-    .theme-toggle {
-        position: static;
-        margin-bottom: 1rem;
-    }
-
-    @media print {
-        .theme-toggle {
-            display: none;
-        }
-
-        body {
-            background: white;
-            color: black;
-        }
-    }
+.more p {
+    max-width: 640px;
+    margin: 0 auto 1.5rem;
+    color: var(--text-muted);
 }

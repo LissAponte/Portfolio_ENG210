@@ -1,208 +1,50 @@
+/* =====================================================================
+   Contact page styles (shared styles live in styles.css)
+   ===================================================================== */
 
-/* ============= CSS Variables =================== */
-
-:root {
-    --bg-primary: #002147;
-    --bg-secondary: #c4a2fc;
-    --text-primary: #050035;
-    --text-secondary: cornflowerblue;
-    --color-primary: #0047AB;
-    --color-secondary: #d9c6f9;
-    --border-color: black;
-    --shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
-    --border-radius-sm: 30px;
-    --border-radius-md: 50px;
-    --border-radius-lg: 100px;
-}
-
-/* =========== Reset & Base ========== */
-
-
-* {
-
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: 'Segoe UI', sans-serif;
-    background-color: cornflowerblue;
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
-    color: cornflowerblue;
-    line-height: 1.6;
-    padding: 2rem;
-}
-
-/* =========== Header ========== */
-
-header{
+.intro {
     text-align: center;
-    background-color: #002147;
-    position: fixed;
-    top: 1rem;
-    right: 1rem;
-    color: cornflowerblue;
-    padding: 2rem;
-    border-radius: 100px;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    margin-bottom: 2rem;
 }
 
-header h1{
-    font-size: 2rem;
+.intro p {
+    max-width: 680px;
+    margin: 0 auto;
+    color: var(--text-muted);
 }
 
+/* ========== Contact cards ========= */
 
-/* =========== Navigation ========== */
-
-nav ul{
-    display: flex;
-    justify-content: center;
-    list-style: none;
-    margin:  1rem 0 2rem 0;
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
     gap: 1.5rem;
-    flex-wrap: wrap;
 }
 
-nav a{
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.4rem;
     text-decoration: none;
-    color: cornflowerblue;
-    font-weight: bold;
-    transition: color 0.3s ease;
-    font-size: 2.4rem;
-
+    color: var(--text);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
-nav a:hover{
-    color: #0047AB;
-    text-decoration: underline;
+.contact-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--accent-light);
+    color: var(--text);
 }
 
-.nav-container {
-    margin-top: 4rem;
-    margin-left: 18rem;
-    max-width: 900px;
-    padding: 0 20px;
-    background-color: #002147;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    border-radius: 30px;
+.contact-card img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+    margin-bottom: 0.6rem;
 }
 
-/* =========== Main ========== */
-
-main{
-    max-width: 900px;
-    margin: auto;
-}
-
-
-.container{
-    max-width: 900px;
-    margin: auto;
-    padding: 2rem;
-}
-
-.wrapper{
-    max-width: 1300px;
-    margin: auto;
-    padding: 2rem;
-    background-color: #002147;
-    border-radius: 60px;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-
-}
-
-
-/* ========== Container for the contact info list  ========= */
-
-.contact-container{
-    background-color: #002147;
-    margin-top: 2rem;
-    margin-left: -12rem;
-    margin-right: auto;
-    padding: 2rem;
-    border-left: 20px solid black;
-    border-right: 20px solid black;
-    border-radius: 50px;
-    width: 1200px;
-    min-width: 400px;
-    box-sizing: border-box;
-}
-
-a{
-    color: cornflowerblue;
-}
-
-
-
-/* ========== Headings =========== */
-
-h2{
-    color: cornflowerblue;
-    margin-bottom: 1rem;
-    margin-left: 2rem;
-    font-size: 3rem;
-}
-
-
-
-/* ========== P ========= */
-
-p{
-    color: cornflowerblue;
-    text-align: justify;
-    font-size: 1.5rem;
-    font-weight: bold;
-}
-p1{
-    color: cornflowerblue;
-    margin-left: -1rem;
-    font-weight: bold;
-}
-
-/* ========== footer ========= */
-
-
-footer{
-    color: white;
-    margin-top: 28rem;
-    margin-left: -24rem;
-}
-
-
-/* ========== responsive design ========= */
-
-@media (max-width: 768px) {
-    nav ul {
-        flex-direction: column;
-        align-items: center;
-        gap: 1rem;
-    }
-
-    .theme-toggle {
-        position: static;
-        margin-bottom: 1rem;
-    }
-
-    @media print {
-        .theme-toggle {
-            display: none;
-        }
-
-        body {
-            background: white;
-            color: black;
-        }
-    }
+.contact-card .muted {
+    font-size: 0.9rem;
 }
